@@ -1,0 +1,1 @@
+Open index.html locally, or upload index.html and assets/ to the root of a GitHub Pages repository. All media is included. The Nunito font loads from Google Fonts when online; system font fallback is provided.
